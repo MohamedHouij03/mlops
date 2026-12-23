@@ -1,3 +1,7 @@
 mlruns/
-venv
+venv/
 mlflow.db
+model/
+__pycache__/
+rapport.xml
+.pytest_cache/
